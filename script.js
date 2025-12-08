@@ -6,14 +6,11 @@ app.form = document.forms.searchForm;
 app.input = app.form.pokemon;
 app.container = document.querySelector('[name="pokemonContainer"]');
 
-
-// Fetch Pokémon data
 app.getPokemon = () => {
     const query = app.input.value.trim().toLowerCase();
     if (!query) return;
 
     app.clearElements();
-    app.container.innerHTML = `<p>Searching for "${query}"...</p>`;
 
     fetch(app.url + query)
         .then(res => {
@@ -30,8 +27,6 @@ app.getPokemon = () => {
         });
 };
 
-
-// Display Pokémon on page
 app.displayPokemon = (pokemon) => {
     app.clearElements();
 
@@ -60,14 +55,10 @@ app.displayPokemon = (pokemon) => {
     app.container.appendChild(card);
 };
 
-
-// Clear the Pokémon container
 app.clearElements = () => {
     app.container.innerHTML = "";
 };
 
-
-// Handle form submit
 app.formEvent = () => {
     app.form.addEventListener("submit", (e) => {
         e.preventDefault();
@@ -75,14 +66,10 @@ app.formEvent = () => {
     });
 };
 
-
-// Initialize the app
 app.init = () => {
     app.formEvent();
 };
 
-
-// Run init when DOM is ready
 if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", app.init);
 } else {
