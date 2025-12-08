@@ -1,31 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pokédex - Search Pokémon by Name or ID</title>
-    <meta name="description" content="A simple Pokédex that allows users to search for Pokémon by name or ID and view their information including stats, types, and images.">
+    <meta name="description"
+        content="A simple Pokédex that allows users to search for Pokémon by name or ID and view their information including stats, types, and images.">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
-        <h1>Pokédex</h1>
-        <p>Search for any Pokémon by name or ID to see its details.</p>
+        <div class="wrapper">
+            <h1>Pokédex</h1>
+            <p>Search for any Pokémon by name or ID to see its details.</p>
+        </div>
     </header>
 
     <main>
-        <section aria-label="Search Pokémon">
-            <form name="searchForm">
-                <label for="pokemon">Pokémon Name or ID:</label>
-                <input type="text" name="pokemon" placeholder="e.g., pikachu or 25" required>
-                <button type="submit" name="searchBtn">Search</button>
-            </form>
-        </section>
+        <div class="wrapper">
+            <section aria-label="Search Pokémon">
+                <form name="searchForm">
+                    <label for="pokemon">Pokémon Name or ID:</label>
+                    <input type="text" name="pokemon" placeholder="e.g., pikachu or 25" required>
+                    <button type="submit" name="searchBtn">Search</button>
+                </form>
+            </section>
 
-        <section name="pokemonContainer" aria-label="Pokémon Information">
-            <!-- Pokémon info will be rendered here as articles -->
-        </section>
+            <section name="pokemonContainer" aria-label="Pokémon Information">
+                <!-- Pokémon info will be rendered here as articles -->
+            </section>
+        </div>
     </main>
 
     <footer>
@@ -34,4 +41,5 @@
 
     <script src="app.js"></script>
 </body>
+
 </html>
