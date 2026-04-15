@@ -15,6 +15,7 @@ Stats
 Image
 ⚡ Fast and interactive UI
 📱 Responsive design for different screen sizes
+
 🛠️ Technologies Used
 HTML5
 CSS3
@@ -32,7 +33,6 @@ project-folder/
 User enters a Pokémon name or ID
 JavaScript sends a request to the PokéAPI
 The app retrieves and displays Pokémon data dynamically
-
 👨‍💻 Author
 
 Wilson C
